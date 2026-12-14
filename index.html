@@ -112,16 +112,28 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   .nav a:not(.btn){display:none}
 }
 </style>
+<style>
+.brandrow{display:flex;align-items:center;gap:16px;min-width:0}
+.brandrow .logo img{display:block;height:38px;width:auto}
+.brandrow .brand{border-left:1px solid var(--rule);padding-left:16px;font-size:18px}
+.top .nav{gap:18px}
+.top .wrap{flex-wrap:nowrap;padding-top:8px;padding-bottom:8px}
+@media (max-width:1100px){.brandrow .brand{display:none}}
+footer .flogo img{display:block;height:48px;width:auto}
+footer .wrap{align-items:center}
+@media (max-width:640px){.brandrow .brand{display:none}.brandrow .logo img{height:36px}}
+</style>
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top">The Next Financial Crisis</a>
+    <div class="brandrow"><a class="logo" href="https://www.thuas.com" aria-label="The Hague University of Applied Sciences"><img src="assets/thuas-logo.svg" alt="The Hague University of Applied Sciences" width="135" height="38"></a><a class="brand" href="#top">The Next Financial Crisis</a></div>
     <nav class="nav" aria-label="Main">
-      <a href="#themes">Themes</a>
+      <a href="#expert-sessions">Sessions</a>
       <a href="#programme">Programme</a>
       <a href="#speakers">Speakers</a>
+      <a href="#organisers">Organisers</a>
       <a href="#paper">Background paper</a>
       <a href="#venue">Venue</a>
       <a class="btn btn-primary" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=m2tYomf4PEuTY1tDXF28RXxdpVQVuXFDtXE7xLj762BUMjMyWVZXSFpLUUU5WlFXOVVOOU5EVUpMTC4u">Register</a>
@@ -189,7 +201,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <ol class="prog">
       <li><span class="t">10:30–11:00</span><div><h3>Walk-in coffee</h3></div><span class="room">West 75</span></li>
       <li><span class="t">11:00–11:05</span><div><h3>Opening</h3></div><span class="room">West 75</span></li>
-      <li><span class="t">11:05–12:30</span><div><span class="lbl">Morning</span><h3>Expert sessions: hot topics for applied research and applied education</h3><div class="chips"><span>Banking and green transition</span><span>Money and banking explained</span><span>Anatomy of a major polluter</span><span>Economic modelling lab</span><span>Digital currencies and assets</span></div><p>Five parallel sessions; speakers are listed below</p></div><span class="room">West 75</span></li>
+      <li><span class="t">11:05–12:30</span><div><span class="lbl">Morning</span><h3>Expert sessions: hot topics for applied research and applied education</h3><div class="chips"><span>Digital currencies and assets</span><span>Resonance alongside capitalism</span><span>Anatomy of a major polluter</span><span>Communication for monetary transformation</span><span>Economic Modeling Lab</span></div><p>Five parallel sessions; see <a href="#expert-sessions">the session descriptions</a></p></div><span class="room">West 75</span></li>
       <li><span class="t">12:30–13:15</span><div><h3>Standing lunch and registration</h3><p>Welcome speech and directions to the rooms</p></div><span class="room">Entrance hall</span></li>
       <li><span class="t">13:15–14:30</span><div><h3>Four parallel sessions on key risks</h3><div class="chips"><span>AI</span><span>Ecological and social</span><span>Debt</span><span>Geopolitics</span></div><p>Each session exposes the causes of a possible crisis: three 10-minute introductions, then a 45-minute panel discussion</p></div><span class="room">Rooms 1–4</span></li>
       <li><span class="t">14:30–15:00</span><div><h3>Break</h3></div><span class="room"></span></li>
@@ -202,6 +214,30 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
+<section id="expert-sessions">
+  <style>
+  .xs-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 48px}
+  .xs{border-top:4px solid var(--green);padding-top:16px}
+  .xs .num{font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:600;color:var(--green-text)}
+  .xs h3{font-size:22px;margin:6px 0 8px;font-stretch:88%}
+  .xs .chair{font-weight:700;margin:0 0 10px;font-size:16px}
+  .xs p{font-size:16px;color:var(--muted);margin:0 0 10px;max-width:62ch}
+  @media (max-width:900px){.xs-grid{grid-template-columns:minmax(0,1fr)}}
+  </style>
+  <div class="wrap">
+    <p class="eyebrow">Morning · 10:30–12:30 · West 75</p>
+    <h2>Expert sessions</h2>
+    <p class="lead">Five parallel sessions for speakers and invited professionals and academics. Each session works towards a shared research agenda that researchers, practitioners and policymakers can take forward after the conference.</p>
+    <div class="xs-grid">
+      <article class="xs"><span class="num">Session 1</span><h3>Digital currencies and assets: what's next for applied research?</h3><p class="chair">Chair: Aleksandra Asscheman</p><p>The digital transformation of money is accelerating: in December 2026 the EU reached a political agreement on the digital euro, and the Commission is reviewing MiCAR, with its report due by mid-2027. This expert session discusses what these developments mean for citizens, banks, payment providers and Europe's monetary sovereignty, including the rise of euro stablecoins alongside the digital euro.</p><p>Participants share the questions they encounter in practice. Together we identify where applied research and education can make a difference, for instance through pilots, practice-oriented studies and new course material. The aim is a shared research agenda with concrete questions that researchers, practitioners and policymakers can take forward after the conference.</p></article>
+      <article class="xs"><span class="num">Session 2</span><h3>Resonance alongside capitalism: what should Europe build?</h3><p class="chair">Chair: Linda Snippe</p><p>An economy that depends on continuous financial growth and returns leaves Europe vulnerable on two fronts: it erodes the ecological and social conditions on which it depends, and it offers no real answer to the geopolitical pressure of American financial capitalism and Chinese state capitalism. Drawing on Rosa, Fraser and Jackson and on the varieties-of-capitalism literature, this session asks what Europeans want to build so that ecological recovery, security and room for resonance come first, and Europe takes a position of its own between the US and China.</p><p>We explore which European building blocks, such as co-determination, cooperatives, steward ownership and credit guidance, work now or have worked before, and which incentives, business models and legal constructions need to change. We also discuss what must be protected during the transition, which strategic dependencies Europe should reduce, and with which allies. The aim is to draft a research agenda for applied research, with concrete questions that researchers, practitioners and policymakers can take forward after the session.</p></article>
+      <article class="xs"><span class="num">Session 3</span><h3>Anatomy of a major polluter: dissecting RWE</h3><p class="chair">Chair: Sam Thyroff-Kohl</p><p>How do large polluters use the building blocks of the law to privatise profits, minimise taxes and shift ecological and social costs onto society? This expert session is part of the KIN research project “The anatomy of a major polluter” by THUAS researchers, investigative journalist Thomas Bollen and cartographer Carlijn Kingma. The project focuses on RWE, one of Europe's largest emitters, which brings several layers of law and power together in one group.</p><p>In this session, research into the legal and financial structure of RWE will be presented, from subsidiaries and limited liability to cross-border constructions and governance. Lawyers, economists, civil society organisations and policymakers will then jointly dissect its structure further. The aim is to develop a shared conceptual framework, metaphors and a first visualisation, plus a research agenda on which legal routes can hold such companies accountable and where the legal system needs reform.</p></article>
+      <article class="xs"><span class="num">Session 4</span><h3>Developing a communication strategy for ambitious monetary transformation</h3><p class="chair">Chair: Femke Schootstra</p><p>Crucial for an ambitious transformation of the European monetary system is a communication strategy with coherent new narratives. Narratives, stories and frames that are able to shift thinking about money contribute to a stronger foundation on which proposals can be built. Think for example of money as a neutral medium of exchange or a monetarist understanding of inflation, versus money as a social relation and inflation as a distribution conflict. Combining a long-term vision with a short-term, coordinated communication strategy could slowly but steadily break open what is seen as economically and politically feasible.</p><p>In this KIN research project, together with monetary reformers, we search for the metaphors, frames and narratives that are most obstructing and most promising. In this session, we briefly share our preliminary results and then exchange views and insights to advance our research.</p></article>
+      <article class="xs"><span class="num">Session 5</span><h3>The Economic Modeling Lab: student analysis for questions from the field</h3><p class="chair">Chair: Mathis J.F. Mourey</p><p>NGOs, financial institutions and research groups often face questions that call for quantitative analysis, but they lack the time or in-house capacity to answer them. The Economic Modeling Lab is a new initiative in which students of finance, data science and applied mathematics work in small interdisciplinary teams on analyses and reports requested by the professional field. In this expert session, the initiators present the setup of the lab and its working method, and the types of projects it can take on, from scenario analysis and impact assessment to data work supporting policy and advocacy.</p><p>Participants from civil society, the financial sector, academia and government then share the questions they encounter in their own work. Together they discuss how a student lab can answer these questions responsibly, including supervision, access to data, quality assurance and how the results are used. The aim is a first portfolio of concrete project questions and a network of partners willing to request, co-supervise or use the lab's work after the conference.</p></article>
+    </div>
+  </div>
+</section>
+
 <section id="speakers">
   <div class="wrap">
     <p class="eyebrow">Morning and afternoon</p>
@@ -210,25 +246,82 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
     <div class="subhead"><h3>Morning · Expert sessions</h3><span class="mono">10:30–12:30 · West 75</span></div>
     <div class="sess three">
-      <div class="block"><h3>Banking competitiveness and green transition</h3><ul><li>Brenda Kramer <span>(Sustainable Finance Lab)</span></li></ul></div>
-      <div class="block"><h3>Making money and banking accessible to a broad audience</h3><ul><li>Femke Schootstra <span>(ONE)</span></li></ul></div>
-      <div class="block"><h3>The anatomy of a major polluter</h3><ul><li>Sam Thyroff-Kohl <span>(THUAS)</span></li></ul></div>
-      <div class="block"><h3>Economic modelling lab for long-term value investing</h3><ul><li>Mathis Mourey <span>(THUAS)</span></li></ul></div>
-      <div class="block"><h3>Digital currencies and assets</h3><ul><li>Aleksandra Asscheman <span>(THUAS)</span></li></ul></div>
+      <div class="block"><h3>Digital currencies and assets: what's next for applied research?</h3><ul><li>Chair: Aleksandra Asscheman <span>(THUAS)</span></li></ul></div>
+      <div class="block"><h3>Resonance alongside capitalism: what should Europe build?</h3><ul><li>Chair: Linda Snippe <span>(Inholland)</span></li></ul></div>
+      <div class="block"><h3>Anatomy of a major polluter: dissecting RWE</h3><ul><li>Chair: Sam Thyroff-Kohl <span>(THUAS)</span></li></ul></div>
+      <div class="block"><h3>Developing a communication strategy for ambitious monetary transformation</h3><ul><li>Chair: Femke Schootstra <span>(ONE)</span></li></ul></div>
+      <div class="block"><h3>The Economic Modeling Lab: student analysis for questions from the field</h3><ul><li>Chair: Mathis J.F. Mourey <span>(THUAS)</span></li></ul></div>
     </div>
 
     <div class="subhead"><h3>Afternoon · Parallel sessions on key risks</h3><span class="mono">13:15–14:30</span></div>
     <div class="sess">
       <div class="block"><span class="lbl">Debt</span><ul><li>Joeri Schasfoort <span>(Money &amp; Macro)</span></li><li>Edgar Wortmann <span>(Ons Geld)</span></li><li>Thomas Bollen <span>(Follow the Money)</span></li></ul></div>
       <div class="block"><span class="lbl">Ecological and social</span><ul><li>Maurits van Joolingen <span>(Ortec Finance)</span></li><li>Brenda Kramer and Philipp Kollenda <span>(Sustainable Finance Lab)</span></li><li>Linda Snippe <span>(Inholland)</span></li></ul></div>
-      <div class="block"><span class="lbl">AI</span><ul><li>Matteo Boneti <span>(THUAS)</span></li><li>Julia Symon <span>(Finance Watch)</span></li><li>Dion Bongaerts <span>(Rotterdam School of Management)</span></li></ul></div>
+      <div class="block"><span class="lbl">AI</span><ul><li>Matteo Bonato <span>(THUAS)</span></li><li>Julia Symon <span>(Finance Watch)</span></li><li>Dion Bongaerts <span>(Rotterdam School of Management)</span></li></ul></div>
       <div class="block"><span class="lbl">Geopolitics</span><ul><li>Mark Sanders <span>(Maastricht University)</span></li><li>Harry Geels</li></ul></div>
     </div>
 
     <div class="subhead"><h3>Afternoon · Plenary panels</h3><span class="mono">15:10–16:55 · Aula</span></div>
     <div class="sess">
-      <div class="block"><span class="lbl">Panel I · 15:10</span><h3>Investing in a Crisis-Prone World: Where to Put Your Money?</h3><ul><li>Maurits van Joolingen <span>(Ortec Finance)</span></li><li>Matteo Boneti <span>(THUAS)</span></li><li>Dion Bongaerts <span>(Rotterdam School of Management)</span></li></ul></div>
+      <div class="block"><span class="lbl">Panel I · 15:10</span><h3>Investing in a Crisis-Prone World: Where to Put Your Money?</h3><ul><li>Maurits van Joolingen <span>(Ortec Finance)</span></li><li>Matteo Bonato <span>(THUAS)</span></li><li>Dion Bongaerts <span>(Rotterdam School of Management)</span></li></ul></div>
       <div class="block"><span class="lbl">Panel II · 16:00</span><h3>Reforming the System: What Should Policymakers Do?</h3><ul><li>Mark Sanders <span>(Maastricht University)</span></li><li>Brenda Kramer <span>(Sustainable Finance Lab)</span></li><li>Joeri Schasfoort <span>(Money &amp; Macro)</span></li></ul></div>
+    </div>
+    <div class="subhead"><h3>Speaker profiles</h3><span class="mono">Morning and afternoon</span></div>
+    <style>
+  .people{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px;border-top:2px solid var(--grey)}
+  .people li{display:flex;flex-direction:column;gap:2px;padding:16px 0 18px;border-bottom:1px solid var(--rule)}
+  .people strong{font-size:19px;font-weight:800;font-stretch:88%}
+  .people .role{font-size:15px}
+  .people .org{font-size:15px;color:var(--muted)}
+  .people .bio{font-size:14.5px;line-height:1.5;color:var(--muted);margin:8px 0 0}
+  @media (max-width:900px){.people{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:640px){.people{grid-template-columns:minmax(0,1fr)}}
+    </style>
+    <ul class="people">
+      <li><strong>Aleksandra Asscheman</strong><span class="role">Researcher, New Finance research group</span><span class="org">The Hague University of Applied Sciences</span><p class="bio">Works on digital money and crypto-assets, including the EU Markets in Crypto-Assets regulation (MiCA).</p></li>
+      <li><strong>Thomas Bollen</strong><span class="role">Financial economist and investigative journalist</span><span class="org">Follow the Money</span><p class="bio">Writes about financial malpractice, economic dogmas and their alternatives. Wrote <em>Plenty of Money, but Not for You</em> in collaboration with artist Carlijn Kingma.</p></li>
+      <li><strong>Matteo Bonato</strong><span class="role">Lecturer of Finance and Statistics</span><span class="org">The Hague University of Applied Sciences</span><p class="bio">Holds a PhD and brings experience as a senior quant and portfolio manager, with academic ties to the University of Johannesburg and IPAG Business School in Paris. Researches volatility forecasting in stock, commodity and Bitcoin markets, the effects of climate and geopolitical risk, and spillovers between markets.</p></li>
+      <li><strong>Dion Bongaerts</strong><span class="role">Professor of Financial Technology and Data Analytics</span><span class="org">Rotterdam School of Management, Erasmus University</span><p class="bio">Academic Director Fintech at the Erasmus Center for Data Analytics. Researches credit ratings, market liquidity and fintech, and worked as a risk management quant at ABN AMRO.</p></li>
+      <li><strong>Harry Geels</strong><span class="role">Deputy Editor-in-Chief</span><span class="org">Financial Investigator</span><p class="bio">Also Senior Investment Advisor at Auréus, where he manages assets for a select group of clients.</p></li>
+      <li><strong>Maurits van Joolingen</strong><span class="role">Managing Director, Climate Scenarios &amp; Sustainability</span><span class="org">Ortec Finance</span><p class="bio">Leads ClimateMAPS, Ortec Finance’s climate scenario analysis. Has supported large institutional investors with risk modelling and investment strategy since 2008.</p></li>
+      <li><strong>Philipp Kollenda</strong><span class="role">Researcher</span><span class="org">Sustainable Finance Lab, Utrecht University</span><p class="bio">Has published on what motivates impact investors lending in low-income countries, and co-authored a World Bank paper on sustainability-linked bonds and deforestation.</p></li>
+      <li><strong>Brenda Kramer</strong><span class="role">Executive Director</span><span class="org">Sustainable Finance Lab, Utrecht University</span><p class="bio">Former economist at the Ministry of Finance, the European Commission and De Nederlandsche Bank, and Senior Advisor Responsible Investment at PGGM. Was a member of the EU Platform on Sustainable Finance.</p></li>
+      <li><strong>Mathis J.F. Mourey</strong><span class="role">Lecturer and Senior Researcher in Finance and Data Science</span><span class="org">The Hague University of Applied Sciences</span><p class="bio">Researches systemic risk, digital assets and cross-market contagion. Co-organiser of the conference.</p></li>
+      <li><strong>Mark Sanders</strong><span class="role">Professor of International Economics</span><span class="org">Maastricht University</span><p class="bio">Researches innovation, entrepreneurship, resilience and the transition to sustainability. Member of the Sustainable Finance Lab since 2011.</p></li>
+      <li><strong>Joeri Schasfoort</strong><span class="role">Founder and host</span><span class="org">Money &amp; Macro</span><p class="bio">Makes economic analysis videos for YouTube, Spotify and Nebula. Previously a lecturer at the University of Groningen, where he obtained his PhD.</p></li>
+      <li><strong>Femke Schootstra</strong><span class="org">ONE</span></li>
+      <li><strong>Linda Snippe</strong><span class="role">Associate Lector</span><span class="org">Inholland University of Applied Sciences</span><p class="bio">Researches risk management and risk resilience, the risks of sustainable business strategies, and climate risk in Dutch agriculture.</p></li>
+      <li><strong>Julia Symon</strong><span class="role">Expert</span><span class="org">Finance Watch</span><p class="bio">Works at the Brussels-based NGO that researches and advocates for financial regulation in the public interest, among others on its proposals to close the insurance gap for natural hazards.</p></li>
+      <li><strong>Sam Thyroff-Kohl</strong><span class="org">The Hague University of Applied Sciences</span></li>
+      <li><strong>Edgar Wortmann</strong><span class="role">Lawyer and monetary reformer</span><span class="org">Ons Geld</span><p class="bio">Argues for money creation in public hands and for digital cash. Author of <em>A proposal for radical monetary reform</em> (2016).</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="organisers">
+  <style>
+  .orgs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+  .orgs article{border-top:4px solid var(--green);padding-top:16px}
+  .orgs h3{font-size:24px;font-stretch:85%}
+  .orgs .role{display:block;font-size:16px;margin-top:6px}
+  .orgs .org{display:block;font-size:16px;color:var(--muted)}
+  .orgs p{margin:12px 0 0;font-size:16px;color:var(--muted);max-width:520px}
+  @media (max-width:640px){.orgs{grid-template-columns:minmax(0,1fr)}}
+  </style>
+  <div class="wrap">
+    <p class="eyebrow">THUAS New Finance Research Group</p>
+    <h2>Organisers</h2>
+    <div class="orgs">
+      <article>
+        <h3>Dr. Mathis J.F. Mourey</h3>
+        <span class="role">Lecturer and Senior Researcher in Finance and Data Science</span><span class="org">The Hague University of Applied Sciences</span>
+        <p>Researches systemic risk, digital assets and cross-market contagion, and how to monitor stress in the financial system.</p>
+      </article>
+      <article>
+        <h3>Dr. Martijn J. van der Linden</h3>
+        <span class="role">Professor of Practice (Lector) in New Finance</span><span class="org">The Hague University of Applied Sciences</span>
+        <p>Researches the digitalisation of money: public digital money, stablecoins, financial instability and banking reform.</p>
+      </article>
     </div>
   </div>
 </section>
@@ -302,6 +395,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <footer>
   <div class="wrap">
+    <a class="flogo" href="https://www.thuas.com" aria-label="The Hague University of Applied Sciences"><img src="assets/thuas-logo.svg" alt="The Hague University of Applied Sciences" width="171" height="48"></a>
     <span>Organised by the THUAS New Finance Research Group, The Hague University of Applied Sciences. This page is meant for speakers and invited guests.</span>
     <span>Friday 15 January 2027</span>
   </div>
